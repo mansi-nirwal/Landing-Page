@@ -1,0 +1,212 @@
+* {
+  margin: 0;
+  padding: 0;
+  font-family: "Times New Roman", Times, serif;
+}
+
+html,
+body {
+  height: 100%;
+  width: 100%;
+  background-color: white;
+  color: black;
+}
+
+main {
+  height: 100%;
+  width: 100%;
+}
+
+nav {
+  height: 40px;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  padding-top: 10px;
+  background-color: whitesmoke;
+}
+.between {
+  display: flex;
+}
+.between p {
+  margin: 10px;
+  font-family: "Times New Roman", Times, serif;
+}
+
+.btn {
+  display: flex;
+}
+.btn button {
+  margin: 5px;
+}
+button {
+  padding: 6px;
+  background-color: white;
+  border: 1px solid purple;
+  color: purple;
+  cursor: pointer;
+}
+button:hover {
+  background: linear-gradient(rgb(197, 53, 197), rgb(170, 153, 153));
+}
+.pre {
+  background: linear-gradient(purple, rgb(207, 67, 90));
+  color: white;
+  border: none;
+  margin-right: 20px;
+  border-radius: 4px;
+}
+
+.main {
+  padding-top: 7%;
+  height: 400px;
+  width: 100%;
+  display: flex;
+  align-self: center;
+  justify-content: space-around;
+  background-color: whitesmoke;
+  overflow: hidden;
+}
+
+.left {
+  width: 45%;
+}
+.left h1 {
+  font-family: Georgia, "Times New Roman", Times, serif;
+  margin-bottom: 10px;
+  font-size: 40px;
+}
+.left p {
+  margin-bottom: 15px;
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.right {
+  background: linear-gradient(purple, rgb(207, 67, 90));
+  width: 40%;
+  border-radius: 50%;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.right img {
+  width: 100%;
+  border-radius: 50%;
+}
+.social-media {
+  height: 12%;
+  width: 100%;
+  background: linear-gradient(purple, rgb(207, 67, 90));
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+}
+.social-media h1 {
+  color: white;
+  font-size: 20px;
+}
+
+.input {
+  height: 1%;
+  padding-top: 1%;
+  width: 100%;
+  background-color: whitesmoke;
+}
+.input h1 {
+  text-align: center;
+}
+
+.input #inp {
+  display: flex;
+  padding: 10px;
+  align-items: center;
+  justify-content: center;
+}
+
+#inp input {
+  padding: 10px;
+  width: 20%;
+  border: 2px solid rgb(241, 235, 235);
+  margin-right: 15px;
+  border-radius: 4px;
+}
+#inp .pre {
+  width: 80px;
+}
+
+.benifits {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-top: 10%;
+  background-color: whitesmoke;
+  overflow-x: auto;
+  white-space: nowrap;
+}
+.benifits .left {
+  margin: 1%;
+  display: flex;
+  flex-wrap: nowrap;
+}
+.benifits img {
+  border-radius: 30px;
+  border: 2px dotted rgb(223, 94, 223);
+  padding: 40px;
+}
+
+.popular-course {
+  width: 100%;
+  height: 80%;
+  background: linear-gradient(rgb(226, 102, 102), rgb(245, 197, 205));
+}
+
+.cards {
+  height: 80%;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-evenly;
+}
+
+.card {
+  padding-bottom: 10px;
+  margin-bottom: 3%;
+  height: 80%;
+  width: 20%;
+  background-color: white;
+}
+
+span {
+  color: rgb(223, 94, 223);
+}
+.main ul {
+  display: flex;
+  align-items: center;
+  justify-content: space-evenly;
+  padding-bottom: 20px;
+  padding-top: 10px;
+}
+.main h4 {
+  font-size: 16px;
+  padding: 10px;
+}
+
+.review {
+  width: 100%;
+  height: 60%;
+  background: linear-gradient(rgb(226, 102, 102), rgb(245, 197, 205));
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  overflow: hidden;
+}
+
+.text {
+  width: 100%;
+  text-align: center;
+  padding: 2%;
+}
